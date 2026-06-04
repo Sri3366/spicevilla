@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Spice Villa</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; line-height: 1.5; background: #f7f4ed; color: #2c2c2c; }
+    header { background: #832929; color: #fff; text-align: center; padding: 2rem 0; }
+    nav { background: #f2b154; padding: 0.5rem 0; }
+    nav ul { display: flex; justify-content: center; gap: 2rem; list-style: none; margin: 0; padding: 0; }
+    nav a { color: #832929; font-weight: bold; text-decoration: none; font-size: 1.1em; }
+    nav a:focus, nav a:hover { text-decoration: underline; }
+    .banner { display: flex; align-items: center; justify-content: center; background: #fffbe8; padding: 2rem; }
+    .banner-text { max-width: 500px; margin-right: 2rem; }
+    .banner img { max-width: 350px; width: 100%; border-radius: 12px; alt: "Spice Villa ambiance - welcoming dining area with traditional decor" }
+    section { margin: 2rem auto; max-width: 800px; padding: 1.5rem; background: #fff; border-radius: 10px; box-shadow: 0 2px 12px rgba(170, 125, 68, 0.06); }
+    h2 { color: #832929; margin-top: 0; }
+    hr { border: none; border-top: 2px solid #e5e5e5; margin: 2rem 0; }
+    table { width: 100%; border-collapse: collapse; margin-top: 0.6em; background: #fcf3e0; }
+    caption { font-weight: bold; margin-bottom: 0.3em; color: #832929; }
+    th, td { border: 1px solid #e3b04b; padding: 0.7em; text-align: center; }
+    form label { display: block; margin-top: 0.8em; margin-bottom: 0.2em; }
+    form input, form select { width: 100%; padding: 0.5em; margin-bottom: 1em; border-radius: 4px; border: 1px solid #d2d2d2; }
+    .required { color: #c3472f; }
+    form button { background: #f2b154; color: #fff; border: none; border-radius: 4px; padding: 0.8em 2em; font-size: 1.1em; cursor: pointer; margin-top: 1em; }
+    form button:hover { background: #832929; }
+    footer { background: #832929; color: #fffbe8; text-align: center; padding: 1.3rem 0; font-size: 1em; margin-top: 2rem; border-top: 5px solid #f2b154;}
+    dl dt { font-weight: bold; color: #832929; }
+    dl dd { margin-left: 1.5em; margin-bottom: 1em; }
+    .map-container { width: 100%; height: 320px; border-radius: 8px; overflow: hidden; background: #e5e5e5; }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Spice Villa</h1>
+  </header>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <ul>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#timings">Timings</a></li>
+      <li><a href="#reservation">Reservation</a></li>
+      <li><a href="#location">Location</a></li>
+    </ul>
+  </nav>
+
+  <!-- Banner Section -->
+  <section class="banner" aria-label="Welcome Banner">
+    <div class="banner-text">
+      <h2>Welcome to Spice Villa</h2>
+      <p>
+        Discover a fusion of tradition and innovation at Spice Villa, where every dish is a celebration of India’s vibrant spices and rich culinary heritage.<br>
+        Our food philosophy: <em>“Bold flavors, authentic experiences, and heartwarming meals made from scratch.”</em>
+      </p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" alt="Spice Villa ambiance - welcoming dining area with traditional decor">
+  </section>
+
+  <hr>
+
+  <!-- Menu Section -->
+  <section id="menu">
+    <h2>Menu & Signature Dishes</h2>
+    <h3><span>Chef’s Signature:</span> Royal Rogan Josh</h3>
+    <blockquote>
+      “Great cuisine doesn’t just satisfy hunger; it sparks joy.”
+    </blockquote>
+    <h4>Best-Selling Dishes</h4>
+    <ol>
+      <li>Royal Rogan Josh</li>
+      <li>Malabar Prawn Curry</li>
+      <li>Tandoori Paneer Tikka</li>
+      <li>Lucknowi Biryani</li>
+      <li>Spice Villa Signature Daal</li>
+    </ol>
+    <h4>Cuisines Offered</h4>
+    <ul>
+      <li>North Indian</li>
+      <li>South Indian</li>
+      <li>Goan</li>
+      <li>Street Food</li>
+      <li>Fusion Asian</li>
+    </ul>
+    <h4>Special Dish Descriptions</h4>
+    <dl>
+      <dt>Royal Rogan Josh</dt>
+      <dd>A slow-cooked lamb delicacy from Kashmir, rich with aromatic spices and creamy yogurt sauce.</dd>
+      <dt>Malabar Prawn Curry</dt>
+      <dd>Fresh prawns simmered in coconut milk, tempered with southern spices and curry leaves.</dd>
+      <dt>Tandoori Paneer Tikka</dt>
+      <dd>Char-grilled paneer cubes, marinated in a blend of yogurt and house-ground spices.</dd>
+      <dt>Lucknowi Biryani</dt>
+      <dd>Fragrant rice layered with marinated chicken and saffron, cooked on ‘dum’ for unmatched flavor.</dd>
+      <dt>Spice Villa Signature Daal</dt>
+      <dd>Black lentils simmered overnight, finished with cream and a smokey ghee tadka.</dd>
+    </dl>
+  </section>
+
+  <hr>
+
+  <!-- Timings Section -->
+  <section id="timings">
+    <h2>Weekly Opening Hours</h2>
+    <table>
+      <caption>Operating Hours – 2025</caption>
+      <thead>
+        <tr>
+          <th>Day</th>
+          <th>Lunch</th>
+          <th>Dinner</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Monday</td>
+          <td>12:00 pm – 3:00 pm</td>
+          <td>6:00 pm – 11:00 pm</td>
+        </tr>
+        <tr>
+          <td>Tuesday</td>
+          <td>12:00 pm – 3:00 pm</td>
+          <td>6:00 pm – 11:00 pm</td>
+        </tr>
+        <tr>
+          <td>Wednesday</td>
+          <td>12:00 pm – 3:00 pm</td>
+          <td>6:00 pm – 11:00 pm</td>
+        </tr>
+        <tr>
+          <td>Thursday</td>
+          <td>12:00 pm – 3:00 pm</td>
+          <td>6:00 pm – 11:00 pm</td>
+        </tr>
+        <tr>
+          <td>Friday</td>
+          <td>12:00 pm – 3:00 pm</td>
+          <td>6:00 pm – 11:30 pm</td>
+        </tr>
+        <tr>
+          <td>Saturday</td>
+          <td>12:30 pm – 4:00 pm</td>
+          <td>6:30 pm – 12:00 am</td>
+        </tr>
+        <tr>
+          <td>Sunday</td>
+          <td colspan="2" style="color:#c3472f;font-weight:bold;">Closed</td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="color:#c3472f; font-size:0.98em;"><strong>Note:</strong> Closed on Sundays.</p>
+  </section>
+
+  <hr>
+
+  <!-- Reservation Section -->
+  <section id="reservation">
+    <h2>Reservation Request</h2>
+    <form aria-label="Reservation Form">
+      <label for="name">Name <span class="required">*</span></label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email <span class="required">*</span></label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="phone">Phone <span class="required">*</span></label>
+      <input type="tel" id="phone" name="phone" pattern="[0-9\-+\s()]{8,}" required>
+
+      <label for="date">Reservation Date <span class="required">*</span></label>
+      <input type="date" id="date" name="date" required>
+
+      <label for="time">Reservation Time <span class="required">*</span></label>
+      <input type="time" id="time" name="time" required>
+
+      <label for="guests">Number of Guests <span class="required">*</span></label>
+      <select id="guests" name="guests" required>
+        <option value="">Select</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5+">5+</option>
+      </select>
+
+      <button type="submit">Submit Reservation</button>
+      <p><span class="required">*</span> Mandatory fields</p>
+    </form>
+  </section>
+
+  <hr>
+
+  <!-- Location Section -->
+  <section id="location">
+    <h2>Find Spice Villa</h2>
+    <div class="map-container" aria-label="Spice Villa Map">
+      <!-- Example embedded Google Map, update address as needed -->
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.8881760485047!2d77.5946!3d12.9716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1670e9c1b0e3%3A0x92241edef8bc5a7!2sSpice%20Villa%20Restaurant!5e0!3m2!1sen!2sin!4v1632992670218!5m2!1sen!2sin"
+        width="100%" height="320" style="border:0;" allowfullscreen="" loading="lazy"
+        title="Spice Villa Location"></iframe>
+    </div>
+  </section>
+
+  <hr>
+  
+  <!-- Footer Section -->
+  <footer>
+    © 2025 Spice Villa | Contact: info@spicevilla.com | Phone: 123-456-7890
+  </footer>
+</body>
+</html>
